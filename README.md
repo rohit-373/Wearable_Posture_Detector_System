@@ -30,8 +30,6 @@ A circuit diagram illustrating the component connections is provided in the `Wea
 
 ### Contributors
 
-* Rohit E
-
-* Pranesh Umasankar
-
-* Hamsavardhan O M
+* [Rohit E](https://github.com/rohit-373)
+* [Pranesh Umasankar](https://github.com/pranesh-u)
+* [Hamsavardhan O M](https://github.com/Hamsavardhan-om)
